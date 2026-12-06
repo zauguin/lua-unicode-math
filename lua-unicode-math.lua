@@ -1,3 +1,5 @@
+require'luamml-mathflatten'
+
 local function sub_style(s) return (s >> 1) | 5 end
 local function sup_style(s) return ((s & 4) >> 1) | (s & 1) | 4 end
 local function num_style(s) return s + 2 - s//6 * 2 end
